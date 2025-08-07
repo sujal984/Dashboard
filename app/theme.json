@@ -1,0 +1,29 @@
+{
+  "token": {
+    "colorPrimary": "#1b1c2d",
+    "colorInfo": "#1b1c2d"
+  },
+  "components": {
+    "Layout": {
+      "headerBg": "rgb(237,243,249)",
+      "headerPadding": "0px 16px",
+      "footerPadding": "10px 16px"
+    },
+    "Menu": {
+      "collapsedIconSize": 20,
+      "itemActiveBg": "rgb(52,53,85)",
+      "itemHoverBg": "rgb(5,5,125)",
+      "itemHoverColor": "rgb(192,195,550)",
+      "itemBg": "transparent",
+      "itemColor": "#c0c3dc",
+      "itemSelectedBg": "rgb(255,255,255)",
+      "subMenuItemSelectedColor": "rgb(192,195,220)",
+      "itemMarginBlock": 2,
+      "fontSize": 16
+    },
+    "Dropdown": {
+      "fontSize": 16,
+      "fontSizeIcon": 20
+    }
+  }
+}

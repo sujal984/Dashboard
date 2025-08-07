@@ -1,0 +1,26 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Light background with subtle shadow -->
+    <rect width="128" height="128" rx="32" fill="white"/>
+    <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#light-gradient)" stroke="#F0F2FF" stroke-width="1"/>
+    
+    <!-- Grid panels with soft borders -->
+    <g opacity="0.95">
+        <rect x="24" y="24" width="32" height="32" rx="8" fill="white" stroke="#E0E7FF" stroke-width="4"/>
+        <rect x="72" y="24" width="32" height="32" rx="8" fill="white" stroke="#E0E7FF" stroke-width="4"/>
+        <rect x="24" y="72" width="32" height="32" rx="8" fill="white" stroke="#E0E7FF" stroke-width="4"/>
+        <rect x="72" y="72" width="32" height="32" rx="8" fill="white" stroke="#E0E7FF" stroke-width="4"/>
+    </g>
+    
+    <!-- Vibrant data elements -->
+    <path d="M40 40L48 32L56 40L64 32" stroke="#4361EE" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="80" cy="80" r="12" fill="#FF2D75" fill-opacity="0.1" stroke="#FF2D75" stroke-width="2"/>
+    <path d="M80 68V80H92" stroke="#FF2D75" stroke-width="2" stroke-linecap="round"/>
+    
+    <defs>
+        <!-- Subtle gradient for depth -->
+        <linearGradient id="light-gradient" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#F8FAFF"/>
+            <stop offset="1" stop-color="#EFF2FF"/>
+        </linearGradient>
+    </defs>
+</svg>

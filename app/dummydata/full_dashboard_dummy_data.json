@@ -1,0 +1,1896 @@
+{
+  "dashboard": {
+    "stats": {
+      "activeUsers": 2450,
+      "projects": 45,
+      "tasks": 220,
+      "revenue": "$42,500"
+    },
+    "recentActivities": [
+      {
+        "user": "Dave Allen",
+        "action": "Updated profile",
+        "time": "12:10 AM"
+      },
+      {
+        "user": "Dave Allen",
+        "action": "Created project",
+        "time": "1:35 AM"
+      },
+      {
+        "user": "Eva King",
+        "action": "Created project",
+        "time": "3:22 PM"
+      },
+      {
+        "user": "Jane Hall",
+        "action": "Updated profile",
+        "time": "6:50 AM"
+      },
+      {
+        "user": "Grace Allen",
+        "action": "Updated profile",
+        "time": "5:31 AM"
+      },
+      {
+        "user": "Eva Young",
+        "action": "Logged in",
+        "time": "5:40 PM"
+      },
+      {
+        "user": "Frank Walker",
+        "action": "Updated profile",
+        "time": "5:41 PM"
+      },
+      {
+        "user": "Dave Lee",
+        "action": "Updated profile",
+        "time": "8:59 PM"
+      },
+      {
+        "user": "Hank Allen",
+        "action": "Updated profile",
+        "time": "5:33 AM"
+      },
+      {
+        "user": "Alice Allen",
+        "action": "Changed password",
+        "time": "9:13 AM"
+      },
+      {
+        "user": "Carol Johnson",
+        "action": "Created project",
+        "time": "5:36 AM"
+      },
+      {
+        "user": "Dave Lee",
+        "action": "Created project",
+        "time": "7:57 AM"
+      },
+      {
+        "user": "Grace Young",
+        "action": "Updated profile",
+        "time": "4:31 PM"
+      },
+      {
+        "user": "Grace Hall",
+        "action": "Logged in",
+        "time": "9:47 PM"
+      },
+      {
+        "user": "John Lee",
+        "action": "Logged in",
+        "time": "3:47 AM"
+      },
+      {
+        "user": "Alice Wright",
+        "action": "Created project",
+        "time": "10:16 AM"
+      },
+      {
+        "user": "Carol Hall",
+        "action": "Updated profile",
+        "time": "5:32 PM"
+      },
+      {
+        "user": "Alice Johnson",
+        "action": "Changed password",
+        "time": "1:54 PM"
+      },
+      {
+        "user": "Hank Smith",
+        "action": "Created project",
+        "time": "10:55 AM"
+      },
+      {
+        "user": "Carol Hall",
+        "action": "Updated profile",
+        "time": "4:14 PM"
+      },
+      {
+        "user": "Jane Allen",
+        "action": "Changed password",
+        "time": "1:52 PM"
+      },
+      {
+        "user": "Frank Hall",
+        "action": "Updated profile",
+        "time": "5:00 PM"
+      },
+      {
+        "user": "John Allen",
+        "action": "Updated profile",
+        "time": "9:52 AM"
+      },
+      {
+        "user": "John Allen",
+        "action": "Created project",
+        "time": "4:51 AM"
+      },
+      {
+        "user": "Jane Doe",
+        "action": "Created project",
+        "time": "10:06 AM"
+      },
+      {
+        "user": "John Young",
+        "action": "Changed password",
+        "time": "8:58 AM"
+      },
+      {
+        "user": "Jane Smith",
+        "action": "Logged in",
+        "time": "7:25 AM"
+      },
+      {
+        "user": "Bob Smith",
+        "action": "Changed password",
+        "time": "9:57 AM"
+      },
+      {
+        "user": "Carol Smith",
+        "action": "Updated profile",
+        "time": "2:45 AM"
+      },
+      {
+        "user": "Hank Allen",
+        "action": "Logged in",
+        "time": "12:26 AM"
+      }
+    ]
+  },
+  "overview": {
+    "analytics": {
+      "traffic": 4200,
+      "conversionRate": "5.2%",
+      "bounceRate": "32%"
+    },
+    "reports": [
+      {
+        "name": "Report 1",
+        "created": "2025-07-04"
+      },
+      {
+        "name": "Report 2",
+        "created": "2025-07-17"
+      },
+      {
+        "name": "Report 3",
+        "created": "2025-02-17"
+      },
+      {
+        "name": "Report 4",
+        "created": "2025-01-14"
+      },
+      {
+        "name": "Report 5",
+        "created": "2025-06-03"
+      },
+      {
+        "name": "Report 6",
+        "created": "2025-07-05"
+      },
+      {
+        "name": "Report 7",
+        "created": "2025-07-23"
+      },
+      {
+        "name": "Report 8",
+        "created": "2025-02-24"
+      },
+      {
+        "name": "Report 9",
+        "created": "2025-02-20"
+      },
+      {
+        "name": "Report 10",
+        "created": "2025-05-30"
+      },
+      {
+        "name": "Report 11",
+        "created": "2025-07-03"
+      },
+      {
+        "name": "Report 12",
+        "created": "2025-06-05"
+      },
+      {
+        "name": "Report 13",
+        "created": "2025-07-21"
+      },
+      {
+        "name": "Report 14",
+        "created": "2025-04-03"
+      },
+      {
+        "name": "Report 15",
+        "created": "2025-02-08"
+      },
+      {
+        "name": "Report 16",
+        "created": "2025-03-19"
+      },
+      {
+        "name": "Report 17",
+        "created": "2025-03-21"
+      },
+      {
+        "name": "Report 18",
+        "created": "2025-04-01"
+      },
+      {
+        "name": "Report 19",
+        "created": "2025-02-25"
+      },
+      {
+        "name": "Report 20",
+        "created": "2025-05-08"
+      },
+      {
+        "name": "Report 21",
+        "created": "2025-06-06"
+      },
+      {
+        "name": "Report 22",
+        "created": "2025-05-22"
+      },
+      {
+        "name": "Report 23",
+        "created": "2025-01-19"
+      },
+      {
+        "name": "Report 24",
+        "created": "2025-04-13"
+      },
+      {
+        "name": "Report 25",
+        "created": "2025-03-16"
+      },
+      {
+        "name": "Report 26",
+        "created": "2025-05-22"
+      },
+      {
+        "name": "Report 27",
+        "created": "2025-06-28"
+      },
+      {
+        "name": "Report 28",
+        "created": "2025-01-12"
+      },
+      {
+        "name": "Report 29",
+        "created": "2025-01-01"
+      },
+      {
+        "name": "Report 30",
+        "created": "2025-03-22"
+      }
+    ],
+    "activityLogs": [
+      {
+        "user": "Grace Lee",
+        "action": "Logged in",
+        "time": "2:27 PM"
+      },
+      {
+        "user": "Jane Wright",
+        "action": "Updated profile",
+        "time": "8:20 PM"
+      },
+      {
+        "user": "Jane Doe",
+        "action": "Updated profile",
+        "time": "9:36 AM"
+      },
+      {
+        "user": "John Lee",
+        "action": "Created project",
+        "time": "12:55 PM"
+      },
+      {
+        "user": "Hank Doe",
+        "action": "Updated profile",
+        "time": "12:11 PM"
+      },
+      {
+        "user": "Eva Hall",
+        "action": "Updated profile",
+        "time": "2:43 AM"
+      },
+      {
+        "user": "Grace Young",
+        "action": "Created project",
+        "time": "6:00 AM"
+      },
+      {
+        "user": "Eva Young",
+        "action": "Created project",
+        "time": "11:43 PM"
+      },
+      {
+        "user": "Eva Walker",
+        "action": "Logged in",
+        "time": "3:56 AM"
+      },
+      {
+        "user": "Eva Johnson",
+        "action": "Changed password",
+        "time": "2:29 AM"
+      },
+      {
+        "user": "Alice Wright",
+        "action": "Logged in",
+        "time": "12:48 PM"
+      },
+      {
+        "user": "Frank Doe",
+        "action": "Updated profile",
+        "time": "10:35 PM"
+      },
+      {
+        "user": "Bob Smith",
+        "action": "Logged in",
+        "time": "9:44 PM"
+      },
+      {
+        "user": "Alice King",
+        "action": "Logged in",
+        "time": "8:28 AM"
+      },
+      {
+        "user": "John Johnson",
+        "action": "Changed password",
+        "time": "11:47 AM"
+      },
+      {
+        "user": "Bob Doe",
+        "action": "Changed password",
+        "time": "10:54 AM"
+      },
+      {
+        "user": "John Hall",
+        "action": "Changed password",
+        "time": "1:04 AM"
+      },
+      {
+        "user": "Bob Walker",
+        "action": "Logged in",
+        "time": "11:44 AM"
+      },
+      {
+        "user": "Alice Johnson",
+        "action": "Updated profile",
+        "time": "12:02 AM"
+      },
+      {
+        "user": "Eva Doe",
+        "action": "Logged in",
+        "time": "10:08 AM"
+      },
+      {
+        "user": "Eva Allen",
+        "action": "Changed password",
+        "time": "12:30 AM"
+      },
+      {
+        "user": "Hank Wright",
+        "action": "Changed password",
+        "time": "1:44 PM"
+      },
+      {
+        "user": "Frank Smith",
+        "action": "Created project",
+        "time": "7:10 AM"
+      },
+      {
+        "user": "John Doe",
+        "action": "Created project",
+        "time": "4:30 AM"
+      },
+      {
+        "user": "Frank Allen",
+        "action": "Updated profile",
+        "time": "3:31 PM"
+      },
+      {
+        "user": "Bob King",
+        "action": "Updated profile",
+        "time": "7:03 AM"
+      },
+      {
+        "user": "Jane Smith",
+        "action": "Changed password",
+        "time": "11:30 AM"
+      },
+      {
+        "user": "Alice Johnson",
+        "action": "Created project",
+        "time": "12:16 PM"
+      },
+      {
+        "user": "Bob Smith",
+        "action": "Created project",
+        "time": "9:10 PM"
+      },
+      {
+        "user": "Hank King",
+        "action": "Updated profile",
+        "time": "2:13 PM"
+      }
+    ]
+  },
+  "projects": {
+    "projects": [
+      {
+        "id": 1,
+        "name": "Project 1",
+        "status": "Planned"
+      },
+      {
+        "id": 2,
+        "name": "Project 2",
+        "status": "Planned"
+      },
+      {
+        "id": 3,
+        "name": "Project 3",
+        "status": "Completed"
+      },
+      {
+        "id": 4,
+        "name": "Project 4",
+        "status": "Planned"
+      },
+      {
+        "id": 5,
+        "name": "Project 5",
+        "status": "Planned"
+      },
+      {
+        "id": 6,
+        "name": "Project 6",
+        "status": "In Progress"
+      },
+      {
+        "id": 7,
+        "name": "Project 7",
+        "status": "In Progress"
+      },
+      {
+        "id": 8,
+        "name": "Project 8",
+        "status": "Completed"
+      },
+      {
+        "id": 9,
+        "name": "Project 9",
+        "status": "Planned"
+      },
+      {
+        "id": 10,
+        "name": "Project 10",
+        "status": "In Progress"
+      },
+      {
+        "id": 11,
+        "name": "Project 11",
+        "status": "In Progress"
+      },
+      {
+        "id": 12,
+        "name": "Project 12",
+        "status": "Completed"
+      },
+      {
+        "id": 13,
+        "name": "Project 13",
+        "status": "Planned"
+      },
+      {
+        "id": 14,
+        "name": "Project 14",
+        "status": "Completed"
+      },
+      {
+        "id": 15,
+        "name": "Project 15",
+        "status": "In Progress"
+      },
+      {
+        "id": 16,
+        "name": "Project 16",
+        "status": "In Progress"
+      },
+      {
+        "id": 17,
+        "name": "Project 17",
+        "status": "Completed"
+      },
+      {
+        "id": 18,
+        "name": "Project 18",
+        "status": "Completed"
+      },
+      {
+        "id": 19,
+        "name": "Project 19",
+        "status": "Planned"
+      },
+      {
+        "id": 20,
+        "name": "Project 20",
+        "status": "Completed"
+      },
+      {
+        "id": 21,
+        "name": "Project 21",
+        "status": "Planned"
+      },
+      {
+        "id": 22,
+        "name": "Project 22",
+        "status": "Completed"
+      },
+      {
+        "id": 23,
+        "name": "Project 23",
+        "status": "Completed"
+      },
+      {
+        "id": 24,
+        "name": "Project 24",
+        "status": "In Progress"
+      },
+      {
+        "id": 25,
+        "name": "Project 25",
+        "status": "Planned"
+      },
+      {
+        "id": 26,
+        "name": "Project 26",
+        "status": "In Progress"
+      },
+      {
+        "id": 27,
+        "name": "Project 27",
+        "status": "In Progress"
+      },
+      {
+        "id": 28,
+        "name": "Project 28",
+        "status": "Planned"
+      },
+      {
+        "id": 29,
+        "name": "Project 29",
+        "status": "Completed"
+      },
+      {
+        "id": 30,
+        "name": "Project 30",
+        "status": "Completed"
+      }
+    ],
+    "templates": [
+      "Agile",
+      "Scrum",
+      "Waterfall",
+      "Kanban",
+      "OKR"
+    ]
+  },
+  "tasks": {
+    "taskList": [
+      {
+        "id": 1,
+        "title": "Task 1",
+        "assignedTo": "Jane Young",
+        "status": "Pending"
+      },
+      {
+        "id": 2,
+        "title": "Task 2",
+        "assignedTo": "Dave Walker",
+        "status": "Pending"
+      },
+      {
+        "id": 3,
+        "title": "Task 3",
+        "assignedTo": "Carol Doe",
+        "status": "Done"
+      },
+      {
+        "id": 4,
+        "title": "Task 4",
+        "assignedTo": "Jane Doe",
+        "status": "In Progress"
+      },
+      {
+        "id": 5,
+        "title": "Task 5",
+        "assignedTo": "Jane Young",
+        "status": "Pending"
+      },
+      {
+        "id": 6,
+        "title": "Task 6",
+        "assignedTo": "Grace Smith",
+        "status": "Pending"
+      },
+      {
+        "id": 7,
+        "title": "Task 7",
+        "assignedTo": "Alice Smith",
+        "status": "In Progress"
+      },
+      {
+        "id": 8,
+        "title": "Task 8",
+        "assignedTo": "Jane Smith",
+        "status": "In Progress"
+      },
+      {
+        "id": 9,
+        "title": "Task 9",
+        "assignedTo": "Hank Young",
+        "status": "Pending"
+      },
+      {
+        "id": 10,
+        "title": "Task 10",
+        "assignedTo": "John Johnson",
+        "status": "Done"
+      },
+      {
+        "id": 11,
+        "title": "Task 11",
+        "assignedTo": "Bob Young",
+        "status": "Pending"
+      },
+      {
+        "id": 12,
+        "title": "Task 12",
+        "assignedTo": "Jane Young",
+        "status": "Pending"
+      },
+      {
+        "id": 13,
+        "title": "Task 13",
+        "assignedTo": "Alice Doe",
+        "status": "Done"
+      },
+      {
+        "id": 14,
+        "title": "Task 14",
+        "assignedTo": "Alice Smith",
+        "status": "In Progress"
+      },
+      {
+        "id": 15,
+        "title": "Task 15",
+        "assignedTo": "Bob Hall",
+        "status": "Pending"
+      },
+      {
+        "id": 16,
+        "title": "Task 16",
+        "assignedTo": "Bob Hall",
+        "status": "Done"
+      },
+      {
+        "id": 17,
+        "title": "Task 17",
+        "assignedTo": "Eva Walker",
+        "status": "Done"
+      },
+      {
+        "id": 18,
+        "title": "Task 18",
+        "assignedTo": "Dave Allen",
+        "status": "In Progress"
+      },
+      {
+        "id": 19,
+        "title": "Task 19",
+        "assignedTo": "Bob Walker",
+        "status": "In Progress"
+      },
+      {
+        "id": 20,
+        "title": "Task 20",
+        "assignedTo": "Bob King",
+        "status": "In Progress"
+      },
+      {
+        "id": 21,
+        "title": "Task 21",
+        "assignedTo": "Dave Johnson",
+        "status": "In Progress"
+      },
+      {
+        "id": 22,
+        "title": "Task 22",
+        "assignedTo": "Dave Doe",
+        "status": "Pending"
+      },
+      {
+        "id": 23,
+        "title": "Task 23",
+        "assignedTo": "Eva Hall",
+        "status": "Done"
+      },
+      {
+        "id": 24,
+        "title": "Task 24",
+        "assignedTo": "Bob Johnson",
+        "status": "In Progress"
+      },
+      {
+        "id": 25,
+        "title": "Task 25",
+        "assignedTo": "Hank Wright",
+        "status": "In Progress"
+      },
+      {
+        "id": 26,
+        "title": "Task 26",
+        "assignedTo": "John Lee",
+        "status": "In Progress"
+      },
+      {
+        "id": 27,
+        "title": "Task 27",
+        "assignedTo": "Alice Hall",
+        "status": "Pending"
+      },
+      {
+        "id": 28,
+        "title": "Task 28",
+        "assignedTo": "Alice Allen",
+        "status": "Pending"
+      },
+      {
+        "id": 29,
+        "title": "Task 29",
+        "assignedTo": "Dave Wright",
+        "status": "In Progress"
+      },
+      {
+        "id": 30,
+        "title": "Task 30",
+        "assignedTo": "Grace Smith",
+        "status": "Done"
+      }
+    ],
+    "kanbanBoard": {
+      "columns": {
+        "To Do": [
+          "Task 1",
+          "Task 2",
+          "Task 3",
+          "Task 4",
+          "Task 5",
+          "Task 6",
+          "Task 7",
+          "Task 8",
+          "Task 9",
+          "Task 10"
+        ],
+        "In Progress": [
+          "Task 11",
+          "Task 12",
+          "Task 13",
+          "Task 14",
+          "Task 15",
+          "Task 16",
+          "Task 17",
+          "Task 18",
+          "Task 19",
+          "Task 20"
+        ],
+        "Done": [
+          "Task 21",
+          "Task 22",
+          "Task 23",
+          "Task 24",
+          "Task 25",
+          "Task 26",
+          "Task 27",
+          "Task 28",
+          "Task 29",
+          "Task 30"
+        ]
+      }
+    },
+    "calendar": [
+      {
+        "task": "Task Event 1",
+        "date": "2025-08-14"
+      },
+      {
+        "task": "Task Event 2",
+        "date": "2025-08-09"
+      },
+      {
+        "task": "Task Event 3",
+        "date": "2025-08-22"
+      },
+      {
+        "task": "Task Event 4",
+        "date": "2025-08-26"
+      },
+      {
+        "task": "Task Event 5",
+        "date": "2025-08-09"
+      },
+      {
+        "task": "Task Event 6",
+        "date": "2025-08-16"
+      },
+      {
+        "task": "Task Event 7",
+        "date": "2025-08-18"
+      },
+      {
+        "task": "Task Event 8",
+        "date": "2025-08-23"
+      },
+      {
+        "task": "Task Event 9",
+        "date": "2025-08-28"
+      },
+      {
+        "task": "Task Event 10",
+        "date": "2025-08-05"
+      },
+      {
+        "task": "Task Event 11",
+        "date": "2025-08-20"
+      },
+      {
+        "task": "Task Event 12",
+        "date": "2025-08-27"
+      },
+      {
+        "task": "Task Event 13",
+        "date": "2025-08-24"
+      },
+      {
+        "task": "Task Event 14",
+        "date": "2025-08-12"
+      },
+      {
+        "task": "Task Event 15",
+        "date": "2025-08-25"
+      },
+      {
+        "task": "Task Event 16",
+        "date": "2025-08-03"
+      },
+      {
+        "task": "Task Event 17",
+        "date": "2025-08-30"
+      },
+      {
+        "task": "Task Event 18",
+        "date": "2025-08-31"
+      },
+      {
+        "task": "Task Event 19",
+        "date": "2025-09-01"
+      },
+      {
+        "task": "Task Event 20",
+        "date": "2025-08-10"
+      },
+      {
+        "task": "Task Event 21",
+        "date": "2025-08-25"
+      },
+      {
+        "task": "Task Event 22",
+        "date": "2025-08-07"
+      },
+      {
+        "task": "Task Event 23",
+        "date": "2025-08-29"
+      },
+      {
+        "task": "Task Event 24",
+        "date": "2025-08-10"
+      },
+      {
+        "task": "Task Event 25",
+        "date": "2025-08-09"
+      },
+      {
+        "task": "Task Event 26",
+        "date": "2025-08-14"
+      },
+      {
+        "task": "Task Event 27",
+        "date": "2025-08-19"
+      },
+      {
+        "task": "Task Event 28",
+        "date": "2025-08-17"
+      },
+      {
+        "task": "Task Event 29",
+        "date": "2025-08-09"
+      },
+      {
+        "task": "Task Event 30",
+        "date": "2025-08-29"
+      }
+    ]
+  },
+  "users": {
+    "users": [
+      {
+        "id": 1,
+        "name": "Grace Walker",
+        "role": "Editor"
+      },
+      {
+        "id": 2,
+        "name": "Frank Allen",
+        "role": "Editor"
+      },
+      {
+        "id": 3,
+        "name": "Dave Doe",
+        "role": "Admin"
+      },
+      {
+        "id": 4,
+        "name": "Hank Doe",
+        "role": "Viewer"
+      },
+      {
+        "id": 5,
+        "name": "Alice Hall",
+        "role": "Editor"
+      },
+      {
+        "id": 6,
+        "name": "Frank Young",
+        "role": "Viewer"
+      },
+      {
+        "id": 7,
+        "name": "Alice Smith",
+        "role": "Admin"
+      },
+      {
+        "id": 8,
+        "name": "Jane Lee",
+        "role": "Admin"
+      },
+      {
+        "id": 9,
+        "name": "Jane King",
+        "role": "Viewer"
+      },
+      {
+        "id": 10,
+        "name": "Dave King",
+        "role": "Editor"
+      },
+      {
+        "id": 11,
+        "name": "Alice Hall",
+        "role": "Editor"
+      },
+      {
+        "id": 12,
+        "name": "Carol King",
+        "role": "Editor"
+      },
+      {
+        "id": 13,
+        "name": "Grace Lee",
+        "role": "Editor"
+      },
+      {
+        "id": 14,
+        "name": "Carol Smith",
+        "role": "Admin"
+      },
+      {
+        "id": 15,
+        "name": "Frank Doe",
+        "role": "Admin"
+      },
+      {
+        "id": 16,
+        "name": "Bob Johnson",
+        "role": "Viewer"
+      },
+      {
+        "id": 17,
+        "name": "Grace Hall",
+        "role": "Admin"
+      },
+      {
+        "id": 18,
+        "name": "Hank Lee",
+        "role": "Viewer"
+      },
+      {
+        "id": 19,
+        "name": "Eva Hall",
+        "role": "Admin"
+      },
+      {
+        "id": 20,
+        "name": "Jane Doe",
+        "role": "Editor"
+      },
+      {
+        "id": 21,
+        "name": "Eva Doe",
+        "role": "Admin"
+      },
+      {
+        "id": 22,
+        "name": "Jane Wright",
+        "role": "Viewer"
+      },
+      {
+        "id": 23,
+        "name": "Grace Walker",
+        "role": "Admin"
+      },
+      {
+        "id": 24,
+        "name": "Eva Doe",
+        "role": "Admin"
+      },
+      {
+        "id": 25,
+        "name": "Grace Doe",
+        "role": "Editor"
+      },
+      {
+        "id": 26,
+        "name": "Bob Johnson",
+        "role": "Editor"
+      },
+      {
+        "id": 27,
+        "name": "Bob Walker",
+        "role": "Editor"
+      },
+      {
+        "id": 28,
+        "name": "Dave Lee",
+        "role": "Viewer"
+      },
+      {
+        "id": 29,
+        "name": "Jane Doe",
+        "role": "Viewer"
+      },
+      {
+        "id": 30,
+        "name": "Grace Smith",
+        "role": "Editor"
+      }
+    ],
+    "roles": [
+      "Admin",
+      "Editor",
+      "Viewer"
+    ],
+    "teams": [
+      {
+        "team": "Team 1",
+        "members": 8
+      },
+      {
+        "team": "Team 2",
+        "members": 7
+      },
+      {
+        "team": "Team 3",
+        "members": 5
+      },
+      {
+        "team": "Team 4",
+        "members": 9
+      },
+      {
+        "team": "Team 5",
+        "members": 10
+      }
+    ]
+  },
+  "billing": {
+    "subscription": {
+      "plan": "Enterprise",
+      "renewalDate": "2025-09-01",
+      "status": "Active"
+    },
+    "paymentHistory": [
+      {
+        "amount": "$60",
+        "date": "2025-02-22",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$161",
+        "date": "2024-12-21",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$58",
+        "date": "2024-05-13",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$145",
+        "date": "2024-03-30",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$101",
+        "date": "2024-12-08",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$66",
+        "date": "2024-04-18",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$143",
+        "date": "2024-10-15",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$102",
+        "date": "2024-04-21",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$187",
+        "date": "2024-01-06",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$95",
+        "date": "2025-03-17",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$83",
+        "date": "2024-07-02",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$97",
+        "date": "2025-02-06",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$111",
+        "date": "2024-05-02",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$86",
+        "date": "2024-09-18",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$102",
+        "date": "2025-03-05",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$50",
+        "date": "2025-05-15",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$89",
+        "date": "2024-07-02",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$199",
+        "date": "2025-05-27",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$108",
+        "date": "2024-02-13",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$99",
+        "date": "2025-01-25",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$192",
+        "date": "2025-03-10",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$143",
+        "date": "2024-01-02",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$68",
+        "date": "2025-01-03",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$88",
+        "date": "2024-03-11",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$182",
+        "date": "2024-11-16",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$106",
+        "date": "2025-03-01",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$143",
+        "date": "2025-07-27",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$181",
+        "date": "2025-05-25",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$66",
+        "date": "2024-10-17",
+        "method": "Credit Card"
+      },
+      {
+        "amount": "$54",
+        "date": "2024-05-13",
+        "method": "Credit Card"
+      }
+    ],
+    "invoices": [
+      {
+        "invoiceId": "INV1000",
+        "amount": "$145",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1001",
+        "amount": "$120",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1002",
+        "amount": "$87",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1003",
+        "amount": "$147",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1004",
+        "amount": "$147",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1005",
+        "amount": "$86",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1006",
+        "amount": "$107",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1007",
+        "amount": "$89",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1008",
+        "amount": "$135",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1009",
+        "amount": "$98",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1010",
+        "amount": "$135",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1011",
+        "amount": "$81",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1012",
+        "amount": "$102",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1013",
+        "amount": "$132",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1014",
+        "amount": "$101",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1015",
+        "amount": "$146",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1016",
+        "amount": "$136",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1017",
+        "amount": "$88",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1018",
+        "amount": "$88",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1019",
+        "amount": "$121",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1020",
+        "amount": "$94",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1021",
+        "amount": "$145",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1022",
+        "amount": "$105",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1023",
+        "amount": "$127",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1024",
+        "amount": "$147",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1025",
+        "amount": "$150",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1026",
+        "amount": "$133",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1027",
+        "amount": "$86",
+        "status": "Due"
+      },
+      {
+        "invoiceId": "INV1028",
+        "amount": "$121",
+        "status": "Paid"
+      },
+      {
+        "invoiceId": "INV1029",
+        "amount": "$128",
+        "status": "Paid"
+      }
+    ]
+  },
+  "notifications": {
+    "notifications": [
+      {
+        "id": 1,
+        "message": "Notification 1",
+        "type": "security"
+      },
+      {
+        "id": 2,
+        "message": "Notification 2",
+        "type": "security"
+      },
+      {
+        "id": 3,
+        "message": "Notification 3",
+        "type": "security"
+      },
+      {
+        "id": 4,
+        "message": "Notification 4",
+        "type": "security"
+      },
+      {
+        "id": 5,
+        "message": "Notification 5",
+        "type": "security"
+      },
+      {
+        "id": 6,
+        "message": "Notification 6",
+        "type": "activity"
+      },
+      {
+        "id": 7,
+        "message": "Notification 7",
+        "type": "activity"
+      },
+      {
+        "id": 8,
+        "message": "Notification 8",
+        "type": "security"
+      },
+      {
+        "id": 9,
+        "message": "Notification 9",
+        "type": "security"
+      },
+      {
+        "id": 10,
+        "message": "Notification 10",
+        "type": "system"
+      },
+      {
+        "id": 11,
+        "message": "Notification 11",
+        "type": "system"
+      },
+      {
+        "id": 12,
+        "message": "Notification 12",
+        "type": "security"
+      },
+      {
+        "id": 13,
+        "message": "Notification 13",
+        "type": "security"
+      },
+      {
+        "id": 14,
+        "message": "Notification 14",
+        "type": "system"
+      },
+      {
+        "id": 15,
+        "message": "Notification 15",
+        "type": "security"
+      },
+      {
+        "id": 16,
+        "message": "Notification 16",
+        "type": "security"
+      },
+      {
+        "id": 17,
+        "message": "Notification 17",
+        "type": "activity"
+      },
+      {
+        "id": 18,
+        "message": "Notification 18",
+        "type": "system"
+      },
+      {
+        "id": 19,
+        "message": "Notification 19",
+        "type": "system"
+      },
+      {
+        "id": 20,
+        "message": "Notification 20",
+        "type": "system"
+      },
+      {
+        "id": 21,
+        "message": "Notification 21",
+        "type": "activity"
+      },
+      {
+        "id": 22,
+        "message": "Notification 22",
+        "type": "system"
+      },
+      {
+        "id": 23,
+        "message": "Notification 23",
+        "type": "system"
+      },
+      {
+        "id": 24,
+        "message": "Notification 24",
+        "type": "system"
+      },
+      {
+        "id": 25,
+        "message": "Notification 25",
+        "type": "system"
+      },
+      {
+        "id": 26,
+        "message": "Notification 26",
+        "type": "security"
+      },
+      {
+        "id": 27,
+        "message": "Notification 27",
+        "type": "activity"
+      },
+      {
+        "id": 28,
+        "message": "Notification 28",
+        "type": "system"
+      },
+      {
+        "id": 29,
+        "message": "Notification 29",
+        "type": "security"
+      },
+      {
+        "id": 30,
+        "message": "Notification 30",
+        "type": "activity"
+      }
+    ],
+    "preferences": {
+      "email": true,
+      "sms": false,
+      "push": true
+    }
+  },
+  "integrations": {
+    "connectedApps": [
+      "Slack",
+      "GitHub",
+      "Google Drive",
+      "Figma",
+      "Jira"
+    ],
+    "apiKeys": [
+      {
+        "key": "882924abc",
+        "created": "2025-04-06"
+      },
+      {
+        "key": "237808abc",
+        "created": "2025-07-28"
+      },
+      {
+        "key": "321606abc",
+        "created": "2025-05-15"
+      },
+      {
+        "key": "912177abc",
+        "created": "2025-07-21"
+      },
+      {
+        "key": "690664abc",
+        "created": "2025-02-25"
+      },
+      {
+        "key": "398874abc",
+        "created": "2025-07-21"
+      },
+      {
+        "key": "349338abc",
+        "created": "2025-03-02"
+      },
+      {
+        "key": "145958abc",
+        "created": "2025-03-06"
+      },
+      {
+        "key": "299754abc",
+        "created": "2025-06-26"
+      },
+      {
+        "key": "980528abc",
+        "created": "2025-07-30"
+      }
+    ],
+    "webhooks": [
+      {
+        "url": "https://example.com/webhook/1",
+        "event": "task_created"
+      },
+      {
+        "url": "https://example.com/webhook/2",
+        "event": "task_created"
+      },
+      {
+        "url": "https://example.com/webhook/3",
+        "event": "task_created"
+      },
+      {
+        "url": "https://example.com/webhook/4",
+        "event": "task_created"
+      },
+      {
+        "url": "https://example.com/webhook/5",
+        "event": "task_created"
+      }
+    ]
+  },
+  "documents": {
+    "files": [
+      {
+        "name": "File_1.xlsx",
+        "sharedWith": [
+          "Hank Young",
+          "Frank Johnson"
+        ]
+      },
+      {
+        "name": "File_2.pdf",
+        "sharedWith": [
+          "Dave Allen",
+          "Dave Smith",
+          "Frank Smith"
+        ]
+      },
+      {
+        "name": "File_3.pdf",
+        "sharedWith": [
+          "Dave Lee",
+          "Alice Lee",
+          "Carol Lee"
+        ]
+      },
+      {
+        "name": "File_4.pdf",
+        "sharedWith": [
+          "Alice Walker",
+          "Carol King",
+          "Grace King"
+        ]
+      },
+      {
+        "name": "File_5.pdf",
+        "sharedWith": [
+          "Dave Wright",
+          "Alice Young"
+        ]
+      },
+      {
+        "name": "File_6.xlsx",
+        "sharedWith": [
+          "Bob Lee"
+        ]
+      },
+      {
+        "name": "File_7.pdf",
+        "sharedWith": [
+          "Alice Johnson"
+        ]
+      },
+      {
+        "name": "File_8.docx",
+        "sharedWith": [
+          "Bob Lee",
+          "Dave Allen",
+          "Jane Young"
+        ]
+      },
+      {
+        "name": "File_9.docx",
+        "sharedWith": [
+          "Bob Doe"
+        ]
+      },
+      {
+        "name": "File_10.xlsx",
+        "sharedWith": [
+          "Frank Smith",
+          "Carol Lee",
+          "Frank Walker"
+        ]
+      },
+      {
+        "name": "File_11.xlsx",
+        "sharedWith": [
+          "Grace King",
+          "Eva Lee",
+          "Dave Lee"
+        ]
+      },
+      {
+        "name": "File_12.xlsx",
+        "sharedWith": [
+          "Jane King"
+        ]
+      },
+      {
+        "name": "File_13.xlsx",
+        "sharedWith": [
+          "Eva Wright"
+        ]
+      },
+      {
+        "name": "File_14.xlsx",
+        "sharedWith": [
+          "Eva Johnson",
+          "Eva Allen",
+          "Carol Doe"
+        ]
+      },
+      {
+        "name": "File_15.pdf",
+        "sharedWith": [
+          "Grace Smith",
+          "Carol Johnson"
+        ]
+      },
+      {
+        "name": "File_16.png",
+        "sharedWith": [
+          "Frank Walker"
+        ]
+      },
+      {
+        "name": "File_17.pdf",
+        "sharedWith": [
+          "Jane Johnson"
+        ]
+      },
+      {
+        "name": "File_18.xlsx",
+        "sharedWith": [
+          "Jane Wright"
+        ]
+      },
+      {
+        "name": "File_19.docx",
+        "sharedWith": [
+          "Jane Wright"
+        ]
+      },
+      {
+        "name": "File_20.pdf",
+        "sharedWith": [
+          "John Hall"
+        ]
+      },
+      {
+        "name": "File_21.docx",
+        "sharedWith": [
+          "Hank Lee",
+          "Frank King"
+        ]
+      },
+      {
+        "name": "File_22.pdf",
+        "sharedWith": [
+          "Grace Johnson",
+          "Grace Walker"
+        ]
+      },
+      {
+        "name": "File_23.docx",
+        "sharedWith": [
+          "Frank Wright"
+        ]
+      },
+      {
+        "name": "File_24.docx",
+        "sharedWith": [
+          "Alice Johnson",
+          "John Walker"
+        ]
+      },
+      {
+        "name": "File_25.xlsx",
+        "sharedWith": [
+          "Eva Doe",
+          "Bob Hall"
+        ]
+      },
+      {
+        "name": "File_26.xlsx",
+        "sharedWith": [
+          "Frank Young",
+          "Jane Smith",
+          "Dave Doe"
+        ]
+      },
+      {
+        "name": "File_27.xlsx",
+        "sharedWith": [
+          "Eva Walker"
+        ]
+      },
+      {
+        "name": "File_28.pdf",
+        "sharedWith": [
+          "John Allen"
+        ]
+      },
+      {
+        "name": "File_29.xlsx",
+        "sharedWith": [
+          "Jane Lee"
+        ]
+      },
+      {
+        "name": "File_30.docx",
+        "sharedWith": [
+          "Frank Wright"
+        ]
+      }
+    ]
+  },
+  "settings": {
+    "profile": {
+      "username": "john_doe",
+      "email": "john@example.com",
+      "language": "English"
+    },
+    "preferences": {
+      "theme": "dark",
+      "notifications": true
+    },
+    "security": {
+      "2FA": true,
+      "lastPasswordChange": "2025-07-15"
+    }
+  }
+}

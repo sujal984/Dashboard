@@ -1,0 +1,30 @@
+<!-- <svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="128" height="128" rx="25" fill="#4361EE"/>
+    <rect x="30" y="30" width="30" height="30" rx="5" fill="white" fill-opacity="0.8"/>
+    <rect x="68" y="30" width="30" height="14" rx="3" fill="white" fill-opacity="0.8"/>
+    <rect x="68" y="52" width="30" height="30" rx="5" fill="white" fill-opacity="0.8"/>
+    <path d="M30 76C30 70.4772 34.4772 66 40 66H58V76C58 81.5228 53.5228 86 48 86H40C34.4772 86 30 81.5228 30 76Z" fill="white" fill-opacity="0.8"/>
+    <circle cx="40" cy="76" r="2" fill="#4361EE"/>
+    <circle cx="46" cy="74" r="2" fill="#4361EE"/>
+    <circle cx="52" cy="78" r="2" fill="#4361EE"/>
+</svg> -->
+
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="128" height="128" rx="32" fill="url(#gradient)"/>
+    <g opacity="0.9">
+        <rect x="24" y="24" width="32" height="32" rx="8" fill="white" fill-opacity="0.15" stroke="white" stroke-width="2" stroke-opacity="0.4"/>
+        <rect x="72" y="24" width="32" height="32" rx="8" fill="white" fill-opacity="0.15" stroke="white" stroke-width="2" stroke-opacity="0.4"/>
+        <rect x="24" y="72" width="32" height="32" rx="8" fill="white" fill-opacity="0.15" stroke="white" stroke-width="2" stroke-opacity="0.4"/>
+        <rect x="72" y="72" width="32" height="32" rx="8" fill="white" fill-opacity="0.15" stroke="white" stroke-width="2" stroke-opacity="0.4"/>
+    </g>
+    <path d="M40 40L48 32L56 40L64 32" stroke="#00F0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="80" cy="80" r="12" fill="#FF2D75" fill-opacity="0.2" stroke="#FF2D75" stroke-width="2"/>
+    <path d="M80 68V80H92" stroke="#FF2D75" stroke-width="2" stroke-linecap="round"/>
+    <defs>
+        <linearGradient id="gradient" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#0F0C29"/>
+            <stop offset="1" stop-color="#302B63"/>
+        </linearGradient>
+    </defs>
+</svg>
+
